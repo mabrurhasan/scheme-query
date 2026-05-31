@@ -1,0 +1,489 @@
+[
+  {
+    "id": "pm_kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "category": "Agriculture",
+    "description": "Provides income support of Rs 6000 per year to all land-holding farmer families across India in three equal installments of Rs 2000 each every four months.",
+    "eligibility": {
+      "occupation": ["farmer"],
+      "land_holding": "must own cultivable land",
+      "exclusions": ["income_tax_payers", "government_employees", "pensioners_above_10000"],
+      "min_age": 18
+    },
+    "benefits": ["Rs 6000 per year direct bank transfer", "Three installments of Rs 2000 each", "No intermediaries"],
+    "documents": ["Aadhaar card", "Land ownership records", "Bank account details", "Mobile number"],
+    "apply_url": "https://pmkisan.gov.in",
+    "keywords": ["farmer", "kisan", "agriculture", "land", "income support", "खेती", "किसान", "कृषि"],
+    "state": "all",
+    "benefit_score": 75,
+    "urgency_score": 80
+  },
+  {
+    "id": "pm_fasal_bima",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "Agriculture",
+    "description": "Crop insurance scheme providing financial support to farmers suffering crop loss or damage due to unforeseen events like natural calamities, pests and diseases.",
+    "eligibility": {
+      "occupation": ["farmer"],
+      "min_age": 18,
+      "exclusions": []
+    },
+    "benefits": ["Crop loss insurance coverage", "Low premium rates (2% for Kharif, 1.5% for Rabi)", "Full claim settlement within 2 months"],
+    "documents": ["Aadhaar card", "Land records", "Bank passbook", "Sowing certificate"],
+    "apply_url": "https://pmfby.gov.in",
+    "keywords": ["crop insurance", "fasal bima", "agriculture", "farmer", "natural disaster", "फसल बीमा", "किसान"],
+    "state": "all",
+    "benefit_score": 80,
+    "urgency_score": 70
+  },
+  {
+    "id": "kisan_credit_card",
+    "name": "Kisan Credit Card (KCC)",
+    "category": "Agriculture",
+    "description": "Provides farmers with affordable credit for agricultural needs including crop cultivation, post-harvest expenses, maintenance of farm assets and ancillary activities.",
+    "eligibility": {
+      "occupation": ["farmer", "fisherman", "animal husbandry"],
+      "min_age": 18,
+      "exclusions": []
+    },
+    "benefits": ["Credit up to Rs 3 lakh at 4% interest", "Flexible repayment", "Insurance coverage included"],
+    "documents": ["Aadhaar card", "Land records", "Passport photo", "Bank account"],
+    "apply_url": "https://www.nabard.org/content1.aspx?id=572",
+    "keywords": ["kisan credit", "farm loan", "agriculture credit", "किसान क्रेडिट कार्ड", "कृषि ऋण"],
+    "state": "all",
+    "benefit_score": 72,
+    "urgency_score": 65
+  },
+  {
+    "id": "ayushman_bharat",
+    "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+    "category": "Healthcare",
+    "description": "World's largest health insurance scheme providing Rs 5 lakh health coverage per family per year for secondary and tertiary care hospitalization to poor and vulnerable families.",
+    "eligibility": {
+      "income": "below_poverty_line",
+      "secc_listed": true,
+      "min_age": 0,
+      "exclusions": ["above_poverty_line_with_higher_income"]
+    },
+    "benefits": ["Rs 5 lakh annual health coverage", "Cashless treatment at empanelled hospitals", "Pre and post hospitalization coverage", "No cap on family size"],
+    "documents": ["Aadhaar card", "Ration card", "SECC/BPL certificate", "Mobile number"],
+    "apply_url": "https://pmjay.gov.in",
+    "keywords": ["health insurance", "hospital", "medical", "ayushman", "PMJAY", "healthcare", "स्वास्थ्य", "अस्पताल", "बीमा"],
+    "state": "all",
+    "benefit_score": 95,
+    "urgency_score": 90
+  },
+  {
+    "id": "janani_suraksha_yojana",
+    "name": "Janani Suraksha Yojana (JSY)",
+    "category": "Healthcare",
+    "description": "Safe motherhood intervention scheme to reduce maternal and neonatal mortality by promoting institutional delivery among poor pregnant women.",
+    "eligibility": {
+      "gender": ["female"],
+      "pregnancy": true,
+      "income": "below_poverty_line",
+      "min_age": 18,
+      "max_age": 45
+    },
+    "benefits": ["Cash assistance of Rs 1400 (rural) / Rs 1000 (urban) for delivery", "Free transport to hospital", "Free delivery services"],
+    "documents": ["Aadhaar card", "BPL card", "Pregnancy registration card", "Bank account"],
+    "apply_url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=841&lid=309",
+    "keywords": ["pregnant", "maternity", "delivery", "mother", "birth", "जननी सुरक्षा", "गर्भावस्था", "प्रसव"],
+    "state": "all",
+    "benefit_score": 85,
+    "urgency_score": 95
+  },
+  {
+    "id": "pm_vidya_lakshmi",
+    "name": "Pradhan Mantri Vidya Lakshmi Karyakram",
+    "category": "Education",
+    "description": "Single window platform for students to access education loans and government scholarships from banks for pursuing higher education.",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 35,
+      "education": "pursuing_higher_education",
+      "exclusions": []
+    },
+    "benefits": ["Education loans up to Rs 10 lakh", "Interest subsidy for economically weaker sections", "Single portal access to 40+ banks"],
+    "documents": ["Aadhaar card", "Admission letter", "Academic records", "Income certificate", "Bank account"],
+    "apply_url": "https://www.vidyalakshmi.co.in",
+    "keywords": ["education loan", "scholarship", "higher education", "college", "university", "विद्या लक्ष्मी", "शिक्षा ऋण"],
+    "state": "all",
+    "benefit_score": 80,
+    "urgency_score": 75
+  },
+  {
+    "id": "nsp_scholarship",
+    "name": "National Scholarship Portal (NSP) - SC/ST/OBC Scholarships",
+    "category": "Education",
+    "description": "Centralized scholarship platform providing pre-matric and post-matric scholarships to students from SC, ST, OBC, and minority communities for academic excellence.",
+    "eligibility": {
+      "category": ["SC", "ST", "OBC", "minority"],
+      "min_age": 10,
+      "max_age": 35,
+      "income": "family_income_below_2_5_lakh"
+    },
+    "benefits": ["Pre-matric scholarship up to Rs 7000/year", "Post-matric scholarship up to Rs 12000/year", "Merit scholarship up to Rs 20000/year"],
+    "documents": ["Aadhaar card", "Caste certificate", "Income certificate", "Academic marksheet", "Bank account"],
+    "apply_url": "https://scholarships.gov.in",
+    "keywords": ["scholarship", "SC ST OBC", "education", "minority", "छात्रवृत्ति", "अनुसूचित जाति", "अनुसूचित जनजाति"],
+    "state": "all",
+    "benefit_score": 78,
+    "urgency_score": 80
+  },
+  {
+    "id": "sukanya_samridhi",
+    "name": "Sukanya Samridhi Yojana",
+    "category": "Education",
+    "description": "Small savings scheme for girl child education and marriage expenses with high interest rate and tax benefits.",
+    "eligibility": {
+      "gender": ["female"],
+      "max_age": 10,
+      "exclusions": []
+    },
+    "benefits": ["8.2% annual interest rate", "Tax exemption under Section 80C", "Account matures at age 21"],
+    "documents": ["Girl child birth certificate", "Parent/guardian Aadhaar", "Address proof"],
+    "apply_url": "https://www.indiapost.gov.in/Financial/Pages/Content/SukanyaSamriddhiYojana.aspx",
+    "keywords": ["girl child", "daughter", "education savings", "sukanya", "बेटी", "सुकन्या समृद्धि", "बालिका"],
+    "state": "all",
+    "benefit_score": 70,
+    "urgency_score": 55
+  },
+  {
+    "id": "pmay_urban",
+    "name": "Pradhan Mantri Awas Yojana - Urban (PMAY-U)",
+    "category": "Housing",
+    "description": "Housing for All mission providing affordable housing to urban poor through credit linked subsidy, in-situ slum redevelopment and affordable housing.",
+    "eligibility": {
+      "income": ["EWS", "LIG", "MIG"],
+      "property": "no_pucca_house",
+      "min_age": 18,
+      "exclusions": ["existing_home_owners"]
+    },
+    "benefits": ["Interest subsidy up to Rs 2.67 lakh", "Home loans at subsidized rates", "Pucca house with basic amenities"],
+    "documents": ["Aadhaar card", "Income certificate", "No property certificate", "Bank account"],
+    "apply_url": "https://pmaymis.gov.in",
+    "keywords": ["house", "home", "urban housing", "slum", "pradhan mantri awas", "घर", "आवास", "मकान"],
+    "state": "all",
+    "benefit_score": 90,
+    "urgency_score": 85
+  },
+  {
+    "id": "pmay_rural",
+    "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "category": "Housing",
+    "description": "Rural housing scheme to provide pucca houses with basic amenities to all homeless and houseless people in rural areas.",
+    "eligibility": {
+      "area": "rural",
+      "income": "below_poverty_line",
+      "property": "no_pucca_house",
+      "min_age": 18
+    },
+    "benefits": ["Rs 1.2 lakh grant (plain areas)", "Rs 1.3 lakh grant (hilly areas)", "90-95 person-days MGNREGA wages", "Toilet construction support"],
+    "documents": ["Aadhaar card", "SECC list inclusion", "Bank account", "Job card (if MGNREGA)"],
+    "apply_url": "https://pmayg.nic.in",
+    "keywords": ["rural house", "gramin awas", "village housing", "BPL housing", "ग्रामीण आवास", "गाँव", "मकान"],
+    "state": "all",
+    "benefit_score": 92,
+    "urgency_score": 88
+  },
+  {
+    "id": "mgnrega",
+    "name": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+    "category": "Employment",
+    "description": "Guarantees 100 days of wage employment per financial year to rural households whose adult members volunteer to do unskilled manual work.",
+    "eligibility": {
+      "area": "rural",
+      "min_age": 18,
+      "exclusions": []
+    },
+    "benefits": ["100 days guaranteed employment per year", "Minimum wage payment within 15 days", "Job card issued", "Social security"],
+    "documents": ["Aadhaar card", "Residence proof", "Passport photo", "Bank account"],
+    "apply_url": "https://nrega.nic.in",
+    "keywords": ["job guarantee", "rural employment", "wages", "mgnrega", "nrega", "रोजगार गारंटी", "मनरेगा"],
+    "state": "all",
+    "benefit_score": 73,
+    "urgency_score": 82
+  },
+  {
+    "id": "pm_mudra_yojana",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "category": "Employment",
+    "description": "Provides loans up to Rs 10 lakh to non-corporate, non-farm small/micro enterprises for income generating activities.",
+    "eligibility": {
+      "occupation": ["small_business", "self_employed", "entrepreneur"],
+      "min_age": 18,
+      "exclusions": ["agriculture"]
+    },
+    "benefits": ["Shishu: loans up to Rs 50,000", "Kishore: Rs 50,001 to Rs 5 lakh", "Tarun: Rs 5 lakh to Rs 10 lakh", "No collateral required"],
+    "documents": ["Aadhaar card", "Business plan", "Address proof", "Passport photo", "Bank account"],
+    "apply_url": "https://www.mudra.org.in",
+    "keywords": ["business loan", "self employment", "entrepreneur", "mudra", "small business", "मुद्रा", "व्यापार", "उद्यम"],
+    "state": "all",
+    "benefit_score": 82,
+    "urgency_score": 70
+  },
+  {
+    "id": "startup_india",
+    "name": "Startup India",
+    "category": "Employment",
+    "description": "Flagship initiative to build a strong ecosystem for nurturing innovation and startups in India to drive sustainable economic growth.",
+    "eligibility": {
+      "occupation": ["startup_founder", "entrepreneur"],
+      "company_age": "less_than_10_years",
+      "min_age": 18
+    },
+    "benefits": ["Tax exemption for 3 years", "Rs 10,000 crore fund of funds", "Fast-track patent examination", "Self-certification compliance"],
+    "documents": ["Company registration", "DPIIT recognition", "Aadhaar card", "Bank account"],
+    "apply_url": "https://www.startupindia.gov.in",
+    "keywords": ["startup", "innovation", "entrepreneur", "technology", "venture", "स्टार्टअप", "उद्यमिता"],
+    "state": "all",
+    "benefit_score": 85,
+    "urgency_score": 60
+  },
+  {
+    "id": "pm_shram_yogi_mandhan",
+    "name": "PM Shram Yogi Maan-dhan (PM-SYM)",
+    "category": "Social Security",
+    "description": "Pension scheme for unorganised workers providing assured monthly pension of Rs 3000 after age 60.",
+    "eligibility": {
+      "occupation": ["unorganised_worker", "daily_wage"],
+      "income": "monthly_income_below_15000",
+      "min_age": 18,
+      "max_age": 40,
+      "exclusions": ["EPFO_member", "ESIC_member", "income_tax_payer"]
+    },
+    "benefits": ["Rs 3000 monthly pension after 60", "Equal contribution by government", "Life insurance coverage"],
+    "documents": ["Aadhaar card", "Bank account/Jan Dhan account", "Mobile number"],
+    "apply_url": "https://maandhan.in",
+    "keywords": ["pension", "unorganised worker", "daily wage", "retirement", "श्रमिक", "पेंशन", "मजदूर"],
+    "state": "all",
+    "benefit_score": 75,
+    "urgency_score": 65
+  },
+  {
+    "id": "atal_pension_yojana",
+    "name": "Atal Pension Yojana (APY)",
+    "category": "Social Security",
+    "description": "Pension scheme for workers in unorganised sector providing guaranteed minimum pension of Rs 1000 to Rs 5000 per month at age 60.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "bank_account": true,
+      "exclusions": ["income_tax_payer"]
+    },
+    "benefits": ["Rs 1000 to Rs 5000 monthly pension at 60", "Government co-contribution for eligible subscribers", "Spouse pension on subscriber death"],
+    "documents": ["Aadhaar card", "Savings bank account", "Mobile number"],
+    "apply_url": "https://npscra.nsdl.co.in/scheme-details.php",
+    "keywords": ["pension", "retirement", "savings", "atal pension", "अटल पेंशन", "सेवानिवृत्ति"],
+    "state": "all",
+    "benefit_score": 70,
+    "urgency_score": 60
+  },
+  {
+    "id": "beti_bachao_beti_padhao",
+    "name": "Beti Bachao Beti Padhao (BBBP)",
+    "category": "Women",
+    "description": "Scheme to address declining child sex ratio and promote education of girl child through awareness and targeted interventions.",
+    "eligibility": {
+      "gender": ["female"],
+      "min_age": 0,
+      "max_age": 18,
+      "exclusions": []
+    },
+    "benefits": ["Sukanya Samridhi account benefits", "Free education support", "Scholarship opportunities", "Awareness programs"],
+    "documents": ["Birth certificate", "Parent Aadhaar card", "Address proof"],
+    "apply_url": "https://wcd.nic.in/bbbp-schemes",
+    "keywords": ["girl child", "women education", "beti bachao", "daughter", "बेटी बचाओ", "बेटी पढ़ाओ", "बालिका"],
+    "state": "all",
+    "benefit_score": 65,
+    "urgency_score": 70
+  },
+  {
+    "id": "mahila_shakti_kendra",
+    "name": "Mahila Shakti Kendra",
+    "category": "Women",
+    "description": "Empowers rural women through community participation and convergence of schemes for nutrition, health, education, livelihood and awareness.",
+    "eligibility": {
+      "gender": ["female"],
+      "area": "rural",
+      "min_age": 18,
+      "exclusions": []
+    },
+    "benefits": ["Skill training", "Digital literacy", "Health and nutrition support", "Legal awareness"],
+    "documents": ["Aadhaar card", "Address proof", "Mobile number"],
+    "apply_url": "https://wcd.nic.in/schemes/mahila-shakti-kendra",
+    "keywords": ["women empowerment", "rural women", "skill training", "mahila", "महिला शक्ति केंद्र", "महिला"],
+    "state": "all",
+    "benefit_score": 60,
+    "urgency_score": 55
+  },
+  {
+    "id": "nhfdc_disability",
+    "name": "NHFDC Loan Scheme for Persons with Disabilities",
+    "category": "Disability",
+    "description": "Provides financial assistance to persons with disabilities for self-employment, education, rehabilitation and social welfare activities.",
+    "eligibility": {
+      "disability": true,
+      "min_age": 18,
+      "disability_percentage": "minimum_40_percent",
+      "exclusions": []
+    },
+    "benefits": ["Loans up to Rs 30 lakh at concessional rates", "Term loans for business", "Education loans", "Microfinance"],
+    "documents": ["Aadhaar card", "Disability certificate (40%+)", "Income certificate", "Bank account"],
+    "apply_url": "https://www.nhfdc.nic.in",
+    "keywords": ["disability", "divyang", "handicapped", "differently abled", "विकलांग", "दिव्यांग", "अपंग"],
+    "state": "all",
+    "benefit_score": 78,
+    "urgency_score": 75
+  },
+  {
+    "id": "divyangjan_swavalamban",
+    "name": "Divyangjan Swavalamban Yojana",
+    "category": "Disability",
+    "description": "Pension and social security scheme specifically for persons with disabilities providing monthly financial support.",
+    "eligibility": {
+      "disability": true,
+      "disability_percentage": "minimum_40_percent",
+      "income": "below_poverty_line",
+      "min_age": 18
+    },
+    "benefits": ["Monthly pension up to Rs 500", "Assistive devices", "Skill development", "Free bus pass in some states"],
+    "documents": ["Aadhaar card", "Disability certificate", "BPL card", "Bank account"],
+    "apply_url": "https://disabilityaffairs.gov.in",
+    "keywords": ["disability pension", "divyang", "differently abled support", "दिव्यांग स्वावलंबन", "विकलांग पेंशन"],
+    "state": "all",
+    "benefit_score": 70,
+    "urgency_score": 80
+  },
+  {
+    "id": "jan_dhan_yojana",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "category": "Finance",
+    "description": "National mission for financial inclusion to ensure access to financial services like banking, savings, credit, insurance and pension.",
+    "eligibility": {
+      "min_age": 10,
+      "bank_account": false,
+      "exclusions": []
+    },
+    "benefits": ["Zero balance bank account", "RuPay debit card", "Rs 2 lakh accident insurance", "Rs 30,000 life insurance", "Overdraft facility up to Rs 10,000"],
+    "documents": ["Aadhaar card or any KYC document", "Passport photo"],
+    "apply_url": "https://pmjdy.gov.in",
+    "keywords": ["bank account", "financial inclusion", "jan dhan", "savings", "जन धन", "बैंक खाता", "वित्तीय समावेश"],
+    "state": "all",
+    "benefit_score": 65,
+    "urgency_score": 70
+  },
+  {
+    "id": "pm_svanidhi",
+    "name": "PM SVANidhi (Street Vendor AtmaNirbhar Nidhi)",
+    "category": "Finance",
+    "description": "Micro-credit facility for street vendors to resume livelihoods affected by COVID-19 lockdowns with collateral-free working capital loans.",
+    "eligibility": {
+      "occupation": ["street_vendor", "hawker", "rehri_patri"],
+      "min_age": 18,
+      "exclusions": []
+    },
+    "benefits": ["Working capital loan of Rs 10,000 initially", "Subsequent loans up to Rs 50,000", "7% interest subsidy", "Digital transaction rewards"],
+    "documents": ["Aadhaar card", "Vendor certificate or letter of recommendation", "Bank account"],
+    "apply_url": "https://pmsvanidhi.mohua.gov.in",
+    "keywords": ["street vendor", "hawker", "thela", "rehri", "micro loan", "स्ट्रीट वेंडर", "फेरीवाला", "ठेला"],
+    "state": "all",
+    "benefit_score": 72,
+    "urgency_score": 78
+  },
+  {
+    "id": "pmegp",
+    "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "category": "Employment",
+    "description": "Credit-linked subsidy programme for setting up micro-enterprises in non-farm sector to generate employment opportunities.",
+    "eligibility": {
+      "min_age": 18,
+      "education": "class_8_pass_for_above_10_lakh",
+      "occupation": ["unemployed", "self_employed"],
+      "exclusions": ["existing_government_beneficiary"]
+    },
+    "benefits": ["35% subsidy for urban areas", "25% subsidy for rural areas (general)", "15-35% margin money subsidy for SC/ST/Women", "Project cost up to Rs 50 lakh"],
+    "documents": ["Aadhaar card", "Educational certificates", "Project report", "Caste certificate (if applicable)"],
+    "apply_url": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+    "keywords": ["employment generation", "self employment", "subsidy", "enterprise", "PMEGP", "रोजगार सृजन"],
+    "state": "all",
+    "benefit_score": 80,
+    "urgency_score": 68
+  },
+  {
+    "id": "ujjwala_yojana",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "category": "Women",
+    "description": "Provides free LPG connections to women from Below Poverty Line households to protect their health and reduce drudgery.",
+    "eligibility": {
+      "gender": ["female"],
+      "income": "below_poverty_line",
+      "min_age": 18,
+      "exclusions": ["existing_lpg_connection"]
+    },
+    "benefits": ["Free LPG connection (14.2 kg cylinder)", "Rs 1600 financial assistance", "EMI facility for stove and first refill", "Clean cooking fuel"],
+    "documents": ["Aadhaar card", "BPL ration card", "Bank account", "Passport photo"],
+    "apply_url": "https://pmuy.gov.in",
+    "keywords": ["LPG", "gas connection", "cooking gas", "ujjwala", "BPL women", "उज्ज्वला", "गैस कनेक्शन", "एलपीजी"],
+    "state": "all",
+    "benefit_score": 75,
+    "urgency_score": 72
+  },
+  {
+    "id": "pmsby",
+    "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "category": "Social Security",
+    "description": "Accidental death and disability cover insurance scheme available to all bank account holders at very low premium of Rs 20 per year.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 70,
+      "bank_account": true,
+      "exclusions": []
+    },
+    "benefits": ["Rs 2 lakh for accidental death", "Rs 2 lakh for permanent total disability", "Rs 1 lakh for partial disability", "Premium only Rs 20/year"],
+    "documents": ["Aadhaar card", "Bank account", "Mobile number"],
+    "apply_url": "https://jansuraksha.gov.in/Forms-PMSBY.aspx",
+    "keywords": ["accident insurance", "suraksha bima", "life insurance", "death benefit", "सुरक्षा बीमा", "दुर्घटना"],
+    "state": "all",
+    "benefit_score": 68,
+    "urgency_score": 72
+  },
+  {
+    "id": "pmjjby",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "category": "Social Security",
+    "description": "Life insurance scheme providing Rs 2 lakh death coverage for all causes at a premium of only Rs 436 per year.",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 50,
+      "bank_account": true,
+      "exclusions": []
+    },
+    "benefits": ["Rs 2 lakh life coverage", "All cause death covered", "Premium only Rs 436/year", "Auto-renewal"],
+    "documents": ["Aadhaar card", "Bank account", "Mobile number"],
+    "apply_url": "https://jansuraksha.gov.in/Forms-PMJJBY.aspx",
+    "keywords": ["life insurance", "jeevan jyoti", "death cover", "insurance", "जीवन ज्योति बीमा", "जीवन बीमा"],
+    "state": "all",
+    "benefit_score": 70,
+    "urgency_score": 68
+  },
+  {
+    "id": "pm_kaushal_vikas",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "category": "Employment",
+    "description": "Flagship scheme to enable youth to take up industry-relevant skill training to secure better livelihoods.",
+    "eligibility": {
+      "min_age": 15,
+      "max_age": 45,
+      "exclusions": []
+    },
+    "benefits": ["Free skill training", "Rs 8000 reward on completion", "Certificate recognized by industry", "Placement assistance"],
+    "documents": ["Aadhaar card", "10th marksheet or equivalent", "Bank account"],
+    "apply_url": "https://www.pmkvyofficial.org",
+    "keywords": ["skill training", "vocational", "kaushal", "youth", "employment training", "कौशल विकास", "प्रशिक्षण"],
+    "state": "all",
+    "benefit_score": 72,
+    "urgency_score": 75
+  }
+]
